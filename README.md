@@ -1,7 +1,5 @@
 <div align="center">
-  <img src="1.png" width="190" alt="JoJo Stand" />
-  <br><br>
-  <img src="2.png" width="100%" alt="AYSE portal banner" />
+  <img src="1.png" width="100%" alt="AYSE portal banner" />
 </div>
 
 <br>
