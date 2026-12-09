@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="1.png" width="100%" alt="AYSE portal banner" />
+  <img src="1.png" width="190" alt="JoJo Stand" />
+  <br><br>
+  <img src="2.png" width="100%" alt="AYSE portal banner" />
 </div>
 
 <br>
@@ -20,10 +22,11 @@
 
 <table>
   <tr>
+    <td width="38%" valign="middle" align="center">
+      <img src="2.png" width="100%" alt="JoJo Stand artwork" />
+    </td>
     <td width="62%" valign="top">
-
-```bash
-root@ayse:~$ whoami
+      <pre><code>root@ayse:~$ whoami
 Cybersecurity Student
 
 root@ayse:~$ ls skills/
@@ -47,12 +50,7 @@ Reverse Engineering
 Malware Analysis
 
 root@ayse:~$ echo $STATUS
-Always building.
-```
-
-    </td>
-    <td width="38%" valign="middle" align="center">
-      <img src="2.png" width="100%" alt="JoJo Stand artwork" />
+Always building.</code></pre>
     </td>
   </tr>
 </table>
