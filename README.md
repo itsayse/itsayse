@@ -48,17 +48,15 @@ root@ayse:~$ echo $STATUS
 Always building.
 ```
 
-## 🎧 Discord
+## 🌐 Find me
 
 <div align="center">
-  <a href="https://discord.com/users/628151749395480576">
-    <img src="https://lanyard.cnrad.dev/api/628151749395480576?theme=dark&bg=1f232a&borderRadius=8px" alt="Discord presence" />
-  </a>
-  <br>
-  <a href="https://discord.com/users/628151749395480576">628151749395480576</a>
-</div>
 
-> Live Discord presence and activity are provided by Lanyard. Join the Lanyard Discord server to enable the card.
+[![Personal Website](https://img.shields.io/badge/Personal%20Website-itsasye.lol-5865F2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://itsasye.lol/)
+
+[![Daylab](https://img.shields.io/badge/Daylab-daylab.online-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://daylab.online/)
+
+</div>
 
 <br>
 
